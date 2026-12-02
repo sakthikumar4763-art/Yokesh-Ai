@@ -1,0 +1,29 @@
+BUILD YOKESH AI APK (ANDROID)
+
+IMPORTANT: This ZIP now has the correct GitHub repository layout. Do not upload
+the enclosing ZIP file itself as a single file, and do not put the files inside
+an extra yokesh_ai folder.
+
+1. Extract this ZIP on your phone.
+2. In GitHub, create a new repository named yokesh-ai.
+3. Upload the CONTENTS of the extracted folder to the repository root.
+   The repository root must show: package.json, capacitor.config.json, www/,
+   and .github/workflows/build-apk.yml.
+   Make sure the .github folder is included (GitHub may hide it in file pickers).
+4. Open the repository's Actions tab.
+5. Select "Build YOKESH AI APK" and tap "Run workflow".
+6. Wait for the workflow to finish with a green check mark.
+7. Open that successful workflow run. Under Artifacts, download
+   "YOKESH-AI-APK". This download is a ZIP file.
+8. Extract the downloaded artifact ZIP. Inside it is app-debug.apk.
+9. Install app-debug.apk (NOT the downloaded artifact ZIP). If Android asks,
+   allow your browser or file manager to install unknown apps.
+
+If Android still says "There was a problem while parsing the package":
+- Confirm the filename ends in .apk, not .zip.
+- Download the artifact again over a stable connection.
+- Do not rename the ZIP file to .apk.
+- Send the exact app-debug.apk file and the failed Actions log for diagnosis.
+
+The APK is a debug build for personal testing. Online mode needs your own Gemini
+API key entered inside app Settings. Do not put that key in GitHub.
