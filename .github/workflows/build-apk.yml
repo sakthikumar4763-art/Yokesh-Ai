@@ -19,7 +19,7 @@ jobs:
           distribution: temurin
           java-version: '17'
       - run: npm install
-            - name: Prepare web assets
+      - name: Prepare web assets
         run: |
           mkdir -p www
           cp index.html app.js style.css manifest.json sw.js icon.svg www/
